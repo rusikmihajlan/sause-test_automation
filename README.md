@@ -1,6 +1,6 @@
 Framework: WebdriverIO (v9.27.0)
 Environment: Node.js (v.24.13.0), npm (v11.11.0)
-Browsers: Firefox, Microsoft Edge
+Browsers: Firefox (v149.0), Microsoft Edge (v146.0.3856.72)
 
 To install the dependencies use:
 npm install
