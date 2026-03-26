@@ -7,7 +7,7 @@ describe('UC-2: Cart State Logic', () => {
     ];
     beforeEach(async () => {
         await LoginPage.open();
-        await LoginPage.login('standard_user', 'secret_sauce');
+        await LoginPage.login();
     });
     testData.forEach(({item1, item2}) => {
         it (`should update badge when adding ${item1} and ${item2} to cart`, async () => {

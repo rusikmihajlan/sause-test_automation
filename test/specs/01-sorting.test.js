@@ -4,7 +4,7 @@ import InventoryPage from '../pageobjects/inventory.page.js';
 describe('UC-1: Sorting Validation', () => {
     beforeEach(async () => {
         await LoginPage.open();
-        await LoginPage.login('standard_user', 'secret_sauce');
+        await LoginPage.login();
     });
     it('should verify that prices are sorted from low to high', async () => {
         await InventoryPage.selectSort('lohi');
